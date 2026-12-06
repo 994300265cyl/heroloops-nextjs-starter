@@ -1,0 +1,20 @@
+{
+  "name": "heroloops-nextjs-starter",
+  "version": "2.0.0",
+  "description": "5 free keyframe-locked <1.5MB WebM SaaS hero video backgrounds + zero-flash React/Next.js/Tailwind component & FFmpeg VP9 pipeline.",
+  "homepage": "https://heroloops.dev",
+  "license": "MIT",
+  "keywords": [
+    "nextjs",
+    "tailwindcss",
+    "react",
+    "hero-section",
+    "video-background",
+    "landing-page",
+    "saas",
+    "webm",
+    "ffmpeg",
+    "vibe-coding",
+    "cursor"
+  ]
+}
